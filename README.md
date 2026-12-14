@@ -1,138 +1,199 @@
 
+<!-- =====================================================
+     ILIN HASAN SAAD — GITHUB PROFILE
+     Visual identity: Black / Lime / Editorial
+     ===================================================== -->
+
 <div align="center">
 
-  <h1>ILIN HASAN SAAD</h1>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=5&color=C8FF00" width="100%" />
 
-  <h3>Student Developer | Web Development & AI</h3>
+<br><br>
 
-  <p>
-    Exploring technology, building ideas,<br>
-    and turning imagination into real projects.
-  </p>
+# ILIN HASAN SAAD
 
-  <br>
+### Student Developer · Technology Explorer
 
-  <img src="https://komarev.com/ghpvc/?username=ilinhasansaad-del&style=flat&color=C8FF00&label=PROFILE+VIEWS" alt="Profile Views" />
+<p>
+  <code>WEB DEVELOPMENT</code>
+  &nbsp; / &nbsp;
+  <code>ARTIFICIAL INTELLIGENCE</code>
+  &nbsp; / &nbsp;
+  <code>CREATIVE TECHNOLOGY</code>
+</p>
 
-  <br><br>
+<br>
 
-  <a href="https://github.com/ilinhasansaad-del">
-    <img src="https://img.shields.io/github/followers/ilinhasansaad-del?style=flat&color=C8FF00&labelColor=0D0D0D&logo=github&label=Followers" alt="Followers" />
-  </a>
+**I learn by building. I build to understand.**
+
+Exploring technology, developing ideas, and turning experiments into projects.
+
+<br>
+
+<a href="https://github.com/ilinhasansaad-del?tab=repositories">
+  <img src="https://img.shields.io/badge/EXPLORE_MY_WORK-C8FF00?style=for-the-badge&labelColor=0D0D0D" />
+</a>
+
+<a href="mailto:ilinhasansaad@gmail.com">
+  <img src="https://img.shields.io/badge/GET_IN_TOUCH-0D0D0D?style=for-the-badge&logo=gmail&logoColor=C8FF00" />
+</a>
+
+<br><br>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=303830" width="100%" />
 
 </div>
 
 <br>
 
----
+## 01 — ABOUT
 
-## ABOUT ME
+I'm a student developer interested in the intersection of web development, programming, and artificial intelligence.
 
-I'm a student developer passionate about technology, web development, and artificial intelligence.
+I enjoy exploring new technologies, experimenting with AI tools, and building projects that solve real problems.
 
-- Currently learning JavaScript and modern web technologies.
-- Exploring AI tools and development.
-- Interested in building useful and creative projects.
-- Always experimenting with new ideas.
+I believe in understanding how things work instead of simply copying solutions.
 
-**Currently Learning**
+<br>
 
-`JavaScript` · `Advanced CSS` · `Responsive Design` · `Git & GitHub` · `AI Development`
+| FOCUS | CURRENT DIRECTION |
+|:--|:--|
+| Web Development | HTML, CSS & JavaScript |
+| Programming | Python |
+| Development Tools | Git, GitHub & VS Code |
+| Exploration | AI and emerging technologies |
 
----
+<br>
 
-## TECH STACK
+## 02 — CURRENTLY LEARNING
+
+I'm working on strengthening my fundamentals and developing practical skills.
+
+```text
+LEARNING ROADMAP
+
+01  HTML & CSS             Building the foundation
+02  JavaScript             Learning interactive development
+03  Git & GitHub           Understanding version control
+04  APIs                   Connecting applications
+05  Backend Development    Exploring server-side programming
+06  AI Development         Experimenting with intelligent tools
+```
+
+<br>
+
+## 03 — TECHNOLOGY STACK
 
 <div align="left">
 
-  <img src="https://skillicons.dev/icons?i=html,css,js,python,git,github,vscode&theme=dark" alt="Tech Stack" />
-
-</div>
-
----
-
-## GITHUB ANALYTICS
-
-<div align="center">
-
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=ilinhasansaad-del&show_icons=true&hide_border=true&bg_color=0D0D0D&title_color=C8FF00&text_color=F5F7F5&icon_color=C8FF00&include_all_commits=true" alt="GitHub Statistics" />
-
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ilinhasansaad-del&layout=compact&hide_border=true&bg_color=0D0D0D&title_color=C8FF00&text_color=F5F7F5" alt="Most Used Languages" />
+<img src="https://skillicons.dev/icons?i=html,css,js,python,git,github,vscode&theme=dark" />
 
 </div>
 
 <br>
 
-<div align="center">
-
-  <img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=ilinhasansaad-del&hide_border=true&background=0D0D0D&ring=C8FF00&fire=C8FF00&currStreakLabel=C8FF00&sideLabels=F5F7F5&currStreakNum=F5F7F5&sideNums=F5F7F5&dates=84908A" alt="Contribution Streak" />
-
-</div>
-
----
-
-## CONTRIBUTION ACTIVITY
-
-<div align="center">
-
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ilinhasansaad-del&bg_color=0D0D0D&color=F5F7F5&line=C8FF00&point=C8FF00&area=true&hide_border=true" alt="Contribution Graph" />
-
-</div>
-
----
-
-## GITHUB ACHIEVEMENTS
-
-<div align="center">
-
-  <img src="https://github-profile-trophy.vercel.app/?username=ilinhasansaad-del&theme=darkhub&no-frame=true&no-bg=true&column=6" width="100%" alt="GitHub Trophies" />
-
-</div>
-
----
-
-## FEATURED PROJECTS
+## 04 — SELECTED PROJECT
 
 ### 01 / Number Guessing Game
 
-An interactive number guessing game built with HTML, CSS and JavaScript.
+An interactive browser-based game featuring multiple difficulty levels and a custom gameplay experience.
 
-- Multiple difficulty levels.
-- Interactive gameplay.
-- Custom user interface.
+**Built with**
 
-[Live Demo →](https://n2g-iota.vercel.app/)
+`HTML` &nbsp; `CSS` &nbsp; `JavaScript`
 
-[Source Code →](https://github.com/ilinhasansaad-del)
+<a href="https://n2g-iota.vercel.app/">
+  **VIEW LIVE PROJECT ↗**
+</a>
 
----
+<br>
 
-## CONNECT WITH ME
+More experiments and projects:
 
-<div align="left">
+<a href="https://github.com/ilinhasaad-del?tab=repositories">
+  **BROWSE ALL REPOSITORIES ↗**
+</a>
 
-  <a href="https://twitter.com/ilinsaad">
-    <img src="https://img.shields.io/badge/X-000000?style=flat&logo=x&logoColor=white" alt="X" />
-  </a>
+<br>
 
-  <a href="https://instagram.com/ilin_hasansaad">
-    <img src="https://img.shields.io/badge/Instagram-000000?style=flat&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
+## 05 — GITHUB STATISTICS
 
-  <a href="mailto:ilinhasansaad@gmail.com">
-    <img src="https://img.shields.io/badge/Email-000000?style=flat&logo=gmail&logoColor=white" alt="Email" />
-  </a>
+<div align="center">
+
+<img
+  width="100%"
+  src="https://github-readme-stats.vercel.app/api?username=ilinhasaad-del&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0D0D0D&title_color=C8FF00&text_color=E5EAE5&icon_color=C8FF00&rank_icon=github"
+/>
+
+<br><br>
+
+<img
+  width="100%"
+  src="https://github-readme-stats.vercel.app/api/top-langs/?username=ilinhasaad-del&layout=compact&langs_count=8&hide_border=true&bg_color=0D0D0D&title_color=C8FF00&text_color=E5EAE5"
+/>
 
 </div>
 
-**Email:** ilinhasansaad@gmail.com
+<br>
+
+## 06 — CONTRIBUTION ACTIVITY
+
+<div align="center">
+
+<img
+  width="100%"
+  src="https://github-readme-activity-graph.vercel.app/graph?username=ilinhasaad-del&bg_color=0D0D0D&color=E5EAE5&line=C8FF00&point=C8FF00&area=true&hide_border=true&custom_title=DEVELOPMENT%20ACTIVITY"
+/>
+
+</div>
+
+<br>
+
+## 07 — CONTRIBUTION STREAK
+
+<div align="center">
+
+<img
+  width="100%"
+  src="https://github-readme-streak-stats.herokuapp.com/?user=ilinhasaad-del&hide_border=true&background=0D0D0D&ring=C8FF00&fire=C8FF00&currStreakLabel=C8FF00&sideLabels=E5EAE5&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=84908A"
+/>
+
+</div>
+
+<br>
+
+## 08 — CONNECT
+
+I'm always interested in learning, exchanging ideas, and exploring technology.
+
+<div align="left">
+
+<a href="https://x.com/ilinsaad">
+  <img src="https://img.shields.io/badge/X-0D0D0D?style=for-the-badge&logo=x&logoColor=C8FF00" />
+</a>
+
+<a href="https://instagram.com/ilin_hasansaad">
+  <img src="https://img.shields.io/badge/Instagram-0D0D0D?style=for-the-badge&logo=instagram&logoColor=C8FF00" />
+</a>
+
+<a href="mailto:ilinhasansaad@gmail.com">
+  <img src="https://img.shields.io/badge/Email-0D0D0D?style=for-the-badge&logo=gmail&logoColor=C8FF00" />
+</a>
+
+</div>
+
+<br>
 
 ---
 
 <div align="center">
 
-  <p><i>Always learning. Always building.</i></p>
+### BUILD WITH PURPOSE. LEARN WITH CONSISTENCY.
 
-  <sub>© Ilin Hasan Saad</sub>
+<sub>Designed and maintained by Ilin Hasan Saad.</sub>
+
+<br><br>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=5&color=C8FF00" width="100%" />
 
 </div>
